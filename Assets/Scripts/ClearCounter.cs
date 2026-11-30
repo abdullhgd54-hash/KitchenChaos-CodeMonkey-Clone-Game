@@ -1,10 +1,14 @@
 using UnityEngine;
 
-public class ClearCounter : MonoBehaviour
+public class ClearCounter : BaseCounter
 {
-    
-    public void Interact()
+    [SerializeField] private KitchenObjectSO kitchenObjectSO;
+    public override void Interact(Player player)
     {
-        Debug.Log("Interact");
+        if (HasKitchenObject() && !player.HasKitchenObject())
+            KitchenObject.SetkitchenObjectParent(player);
+        else if(!HasKitchenObject() && player.HasKitchenObject())
+            player.KitchenObject.SetkitchenObjectParent(this);
     }
+
 }
