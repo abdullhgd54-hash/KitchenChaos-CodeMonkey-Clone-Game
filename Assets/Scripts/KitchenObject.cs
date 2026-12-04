@@ -20,9 +20,27 @@ public class KitchenObject : MonoBehaviour
 
         ikitchenObjectParent.KitchenObject = this;
 
-        // set the transform based on the another parent CounterTopPoint
+        // set the transform based on the another parent spawn point
         transform.parent = ikitchenObjectParent.KitchenObjectSpawnPoint;
         transform.localPosition = Vector3.zero;
 
+    }
+
+    public void DestroySelf()
+    {
+        ikitchenObjectParent.ClearKitchenObject();
+        
+        Destroy(gameObject);
+    }
+
+    public static KitchenObject SpawnKitchenObject(KitchenObjectSO kitchenObjectSo,IKitchenObjectParent kitchenObjectParent)
+    {
+        // Transform kitchenObjectSOTransform = kitchenObjectSo.Instantiate(kitchenObjectSO.prefab);
+
+        // KitchenObject kitchenObject = kitchenObjectSOTransform.GetComponent<KitchenObject>();
+        
+        // kitchenObject.SetkitchenObjectParent(kitchenObjectParent);
+
+        return null;
     }
 }

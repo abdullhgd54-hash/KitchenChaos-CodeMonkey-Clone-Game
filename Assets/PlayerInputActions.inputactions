@@ -23,6 +23,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "InteractAlternate",
+                    "type": "Button",
+                    "id": "4f20eb4e-84a6-4333-a293-6f10607c2f51",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -83,17 +92,6 @@
                 },
                 {
                     "name": "",
-                    "id": "335de649-75a7-4ebe-b01b-aa034fec727d",
-                    "path": "<Gamepad>/leftStick",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "2e05c795-4901-4b64-a706-10a21b8c4994",
                     "path": "<Keyboard>/e",
                     "interactions": "",
@@ -105,12 +103,12 @@
                 },
                 {
                     "name": "",
-                    "id": "ccde1af6-f1a0-4771-8567-2ad54a83b129",
-                    "path": "<Gamepad>/buttonNorth",
+                    "id": "6e749085-cb9e-457e-85b4-1c3962d52af1",
+                    "path": "<Keyboard>/f",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Interact",
+                    "action": "InteractAlternate",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

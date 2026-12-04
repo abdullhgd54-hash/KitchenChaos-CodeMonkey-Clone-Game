@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class GameInput : MonoBehaviour
 {
     public event EventHandler OnInteraction;
+    public event EventHandler OnInteractionAlternate;
     private PlayerInputActions  inputActions;
 
     private void Awake()
@@ -13,6 +14,12 @@ public class GameInput : MonoBehaviour
         inputActions.Enable();
 
         inputActions.Player.Interact.performed += Interact_Performed; 
+        inputActions.Player.InteractAlternate.performed += InteractAlternate_Performed; 
+    }
+
+    private void InteractAlternate_Performed(InputAction.CallbackContext context)
+    {
+        OnInteractionAlternate?.Invoke(this, EventArgs.Empty);
     }
 
     private void Interact_Performed(InputAction.CallbackContext context)
