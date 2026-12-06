@@ -12,8 +12,6 @@ public class KitchenObject : MonoBehaviour
 
         // ref another Counter parent
         this.ikitchenObjectParent = ikitchenObjectParent;
-
-        Debug.Log(ikitchenObjectParent);
         
         if(ikitchenObjectParent.HasKitchenObject())
             Debug.LogError($"the {ikitchenObjectParent.GetType().Name} already has kitchen object");
@@ -35,11 +33,11 @@ public class KitchenObject : MonoBehaviour
 
     public static KitchenObject SpawnKitchenObject(KitchenObjectSO kitchenObjectSo,IKitchenObjectParent kitchenObjectParent)
     {
-        // Transform kitchenObjectSOTransform = kitchenObjectSo.Instantiate(kitchenObjectSO.prefab);
+        Transform kitchenObjectSOTransform = Instantiate(kitchenObjectSo.prefab);
 
-        // KitchenObject kitchenObject = kitchenObjectSOTransform.GetComponent<KitchenObject>();
+        KitchenObject kitchenObject = kitchenObjectSOTransform.GetComponent<KitchenObject>();
         
-        // kitchenObject.SetkitchenObjectParent(kitchenObjectParent);
+        kitchenObject.SetkitchenObjectParent(kitchenObjectParent);
 
         return null;
     }
