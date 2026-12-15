@@ -9,6 +9,14 @@ public class ClearCounter : BaseCounter
             KitchenObject.SetkitchenObjectParent(player);
         else if(!HasKitchenObject() && player.HasKitchenObject())
             player.KitchenObject.SetkitchenObjectParent(this);
+        else if (HasKitchenObject() && player.HasKitchenObject())
+        {
+            if (player.KitchenObject.TryGetPlate(out PlateKitchenObject plateKitchenObject) && plateKitchenObject.TryAddIngriedient(KitchenObject.KitchenObjectSO))
+                KitchenObject.DestroySelf();
+            else if(KitchenObject.TryGetPlate(out plateKitchenObject) && plateKitchenObject.TryAddIngriedient(player.KitchenObject.KitchenObjectSO))
+                player.KitchenObject.DestroySelf();
+
+        }
     }
 
 }

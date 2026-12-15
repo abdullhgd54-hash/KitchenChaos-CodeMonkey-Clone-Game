@@ -41,4 +41,18 @@ public class KitchenObject : MonoBehaviour
 
         return null;
     }
+
+    public bool TryGetPlate(out PlateKitchenObject plateKitchenObject)
+    {
+        if (this is PlateKitchenObject plateKitchenObject1)
+        {
+            plateKitchenObject = plateKitchenObject1;
+            return true;
+        }
+        else 
+        {
+            plateKitchenObject = null;
+            return false;
+        };
+    }
 }

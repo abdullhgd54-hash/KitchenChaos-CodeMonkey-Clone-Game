@@ -85,11 +85,19 @@ public class StoveCounter : BaseCounter,IHasProgress
             {
                 player.KitchenObject.SetkitchenObjectParent(this);
                 fryingRecipeSo = GetFryingRecipeSoWithInput(KitchenObject.KitchenObjectSO);
-                state = State.Frying;
                 FryingTimer = 0f;
+                state = State.Frying;
                 OnStateCHanged?.Invoke(this, new() { state = state });
                 OnProgressChanged?.Invoke(this, new() { progressNormalized = FryingTimer / fryingRecipeSo.FryingTimer });
             }
+        }
+        else if (HasKitchenObject() && player.HasKitchenObject() && player.KitchenObject.TryGetPlate(out PlateKitchenObject plateKitchenObject))
+        {
+            if (plateKitchenObject.TryAddIngriedient(KitchenObject.KitchenObjectSO))
+                KitchenObject.DestroySelf();
+            state = State.Idle;
+            OnStateCHanged?.Invoke(this, new() { state = state });
+            OnProgressChanged?.Invoke(this, new() { progressNormalized = 0f });
         }
 
     }

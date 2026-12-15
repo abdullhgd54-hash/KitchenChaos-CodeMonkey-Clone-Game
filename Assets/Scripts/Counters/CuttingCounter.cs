@@ -28,6 +28,11 @@ public class CuttingCounter : BaseCounter, IHasProgress
                 });
             }
         }
+        else if (HasKitchenObject() && player.HasKitchenObject() && player.KitchenObject.TryGetPlate(out PlateKitchenObject plateKitchenObject))
+        {
+            if (plateKitchenObject.TryAddIngriedient(KitchenObject.KitchenObjectSO))
+                KitchenObject.DestroySelf();
+        }
     }
     public override void InteractAlternate(Player player)
     {
