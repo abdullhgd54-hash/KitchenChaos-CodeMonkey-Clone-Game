@@ -10,7 +10,7 @@ public class PlateKitchenObject : KitchenObject
 
     [SerializeField] private List<KitchenObjectSO> validKitchenObjectSOList;
 
-    private List<KitchenObjectSO> kitchenObjectSOList;
+    private List<KitchenObjectSO> kitchenObjectSOList; public List<KitchenObjectSO> KitchenObjectSOList => kitchenObjectSOList;
 
 
     private void Awake()

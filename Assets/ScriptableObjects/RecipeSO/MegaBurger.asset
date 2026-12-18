@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c7144a2bdb002d4fb2445d2aa751c1f, type: 3}
+  m_Name: MegaBurger
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeSO
+  kitchenObjectSOList:
+  - {fileID: 11400000, guid: cf00b2b047cc1cc4c9bde2e87057f1dd, type: 2}
+  - {fileID: 11400000, guid: 07539309b39d5054cb58b43519180d32, type: 2}
+  - {fileID: 11400000, guid: 9555b21fb8062ec41aa0c479b2ed04cd, type: 2}
+  - {fileID: 11400000, guid: ee2a268d516c1b341851d2647878029c, type: 2}
+  - {fileID: 11400000, guid: 6dca3d9af5226014da1b1ab37b14990e, type: 2}
+  recipeName: MegaBurger

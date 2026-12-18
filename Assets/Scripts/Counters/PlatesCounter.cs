@@ -9,7 +9,7 @@ public class PlatesCounter : BaseCounter
     [SerializeField] private KitchenObjectSO plateKitchenObjectSO;
 
     private float spawnPlateTImer;
-    private float spawnPlateTImerMax = 1f;
+    private float spawnPlateTImerMax = 4f;
     private float PlatesSpawendAmount;
     private float PlatesSpawendAmountMax = 4f;
 
